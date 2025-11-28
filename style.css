@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f3f6fa;
+}
+
+header {
+    background: #0054a6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+#searchBox {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    margin-bottom: 20px;
+}
+
+#listEkskul {
+    list-style: none;
+    padding: 0;
+}
+
+#listEkskul li {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    border-left: 5px solid #0054a6;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ddd;
+    margin-top: 40px;
+}
